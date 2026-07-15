@@ -1,0 +1,6 @@
+{
+  "name": "Book Dashboard & AI RAG Bot",
+  "description": "A comprehensive book information dashboard and an AI-powered RAG recommendation chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
